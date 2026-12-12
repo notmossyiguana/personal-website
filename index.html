@@ -5,19 +5,30 @@
   </head>
   <body>
     <img
+  id="iguana"
   src="https://cdn.hackclub.com/01a1644d-95d4-737d-b3ee-eceac67b0af7/depositphotos_711032048-stock-illustration-vector-illustration-cute-doodle-baby-2478157960-removebg-preview.png"
 />
     <h1>an iguana that is mossy</h1>
-    <p>very silly iguana</p>
-    <p>and hack clubber! website is wip</p>
-
+    <p>very silly iguana and hack clubber!</p>
+    <p>my interests include coding, homelabbing/old tech and Minecraft!
+    </p>
     <nav class="social-links" aria-label="Social profiles">
       <a class="social-pill" href="https://github.com/notmossyiguana" target="_blank" rel="noopener noreferrer">
         GitHub
       </a>
-      <a class="social-pill" href="https://pronouns.cc/@mossyiguana" target="_blank" rel="noopener noreferrer">
-        pronouns.cc
+      <a class="social-pill" href="https://chaos.social/@mossy" target="_blank" rel="noopener noreferrer">
+        Mastodon
       </a>
     </nav>
+<script>
+  const img = document.getElementById("iguana");
+  img.addEventListener("click", () => {
+    img.classList.add("spin");
+  });
+  img.addEventListener("animationend", () => {
+    img.classList.remove("spin");
+  });
+</script>
+
   </body>
 </html>
